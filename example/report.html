@@ -1,0 +1,15 @@
+<!doctype html><html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login Monitor</title><style>
+body{font:16px system-ui;background:#101827;color:#ecf2ff;margin:40px auto;padding:0 18px;max-width:1000px}
+h1{font-size:42px} a{color:#a2d5ff} table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:12px;border-bottom:1px solid #425374} .scroll{overflow:auto}
+</style><h1>Login Monitor</h1>
+<p><strong>734</strong> events · <strong>46</strong> failures ·
+<strong>3</strong> alerts</p>
+<p>Alerts are leads for human review. Shared IPs or forgotten passwords can produce similar patterns.</p>
+<p><a href="alerts.csv">Download alert evidence</a></p>
+<div class="scroll"><table><thead><tr><th>Time (UTC)</th><th>Rule</th><th>Account</th>
+<th>Source</th><th>Evidence count</th></tr></thead><tbody><tr><td>2026-01-05T09:08:40+00:00</td><td>Repeated failures</td><td>demo_alex</td><td>198.51.100.10</td><td>5</td></tr><tr><td>2026-01-05T09:10:20+00:00</td><td>Success after failures</td><td>demo_alex</td><td>198.51.100.10</td><td>7</td></tr><tr><td>2026-01-05T09:17:00+00:00</td><td>Failures across accounts</td><td>(multiple)</td><td>203.0.113.20</td><td>5</td></tr></tbody></table></div>
+<p>Rules use a five-minute window. Repeated alerts for the same rule, account, and source
+are suppressed for five minutes.</p></html>
