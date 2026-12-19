@@ -1,0 +1,4 @@
+timestamp,rule,account,source,matched_count
+2026-01-05T09:08:40+00:00,Repeated failures,demo_alex,198.51.100.10,5
+2026-01-05T09:10:20+00:00,Success after failures,demo_alex,198.51.100.10,7
+2026-01-05T09:17:00+00:00,Failures across accounts,(multiple),203.0.113.20,5
